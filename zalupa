@@ -1,0 +1,1 @@
+mkdir my-first-commit && cd my-first-commit && git init && echo "Привет, GitHub!" > README.md && git add . && git commit -m "Мой первый коммит 🚀" && git branch -M main && git remote add origin https://github.com/<uli43stvo>/my-first-commit.git && git push -u origin main
